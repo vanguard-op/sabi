@@ -16,7 +16,7 @@ dependencies:
   go_router: ^18.0.2
   intl: ^0.20.3
   rive: ^0.14.11
-  http: ^1.6.0
+  http: ^1.7.0
   # Platform secure storage for the session cookie (D-039). Native Flutter has
   # no browser cookie jar, so the HttpOnly session cookie is held here and
   # restored on launch; it is the native equivalent of the browser jar.
